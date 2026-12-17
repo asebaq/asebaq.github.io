@@ -264,13 +264,6 @@ export const projects = [
     stack: ["YOLO", "ONNX Runtime", "Electron", "GenTL"],
     link: "",
   },
-  {
-    title: "BlacksmithAI",
-    kicker: "Agentic pipeline · freelance",
-    body: "Natural language to CAD. A multi-stage agent state machine (decompose → plan → assemble → execute → validate → repair) over a deterministic JSON IR with content-addressed caching, image grounding and human-in-the-loop review; verifier tools let the model self-check before execution.",
-    stack: ["FastAPI", "Qdrant", "CadQuery", "react-three-fiber"],
-    link: "https://blacksmithai.org",
-  },
 ];
 
 // ── Background ──────────────────────────────────────────────────────────────
